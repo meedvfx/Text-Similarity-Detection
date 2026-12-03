@@ -40,7 +40,7 @@ Il est recommandé d'utiliser un environnement virtuel pour ne pas polluer votre
 
 ### 1. Cloner le projet
 ```bash
-git clone https://github.com/votre-utilisateur/Text-Similarity-Detection.git
+git clone https://github.com/meedvfx/Text-Similarity-Detection.git
 cd Text-Similarity-Detection
 ```
 
@@ -101,6 +101,7 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 
 Ce projet a été développé par **Mohamed ZAHZOUH**.
 
+- 🐙 **GitHub** : [@meedvfx](https://github.com/meedvfx)
 - 🌍 **LinkedIn** : [Mohamed ZAHZOUH](https://www.linkedin.com/in/mohamed-zahzouh-1402a7318/)
 - 📧 **Contact** : [mohamedzahzouh2006@gmail.com](mailto:mohamedzahzouh2006@gmail.com)
 
